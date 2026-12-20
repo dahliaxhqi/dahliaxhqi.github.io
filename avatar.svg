@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 320" role="img" aria-label="Placeholder avatar">
+  <rect width="320" height="320" rx="48" fill="#eef3fb"/>
+  <rect x="18" y="18" width="284" height="284" rx="36" fill="#ffffff" stroke="#012169" stroke-width="2" stroke-dasharray="8 8"/>
+  <circle cx="160" cy="124" r="46" fill="#c5d0e6"/>
+  <path d="M78 248c14-46 46-70 82-70s68 24 82 70" fill="#c5d0e6"/>
+  <text x="160" y="292" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="16" fill="#012169">To fill in / Photo</text>
+</svg>
