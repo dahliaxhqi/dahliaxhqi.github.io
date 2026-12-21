@@ -16,7 +16,7 @@
       <a class="brand" href="#top">Dahlia</a>
       <nav aria-label="Sections">
         <a href="#publication">Publication</a>
-        <a href="#work">Work</a>
+        <a href="#projects">Projects</a>
         <a href="#experience">Experience</a>
         <a href="#education">Education</a>
         <a href="resume.html">Resume</a>
@@ -39,7 +39,7 @@
           <li>Tech</li>
         </ol>
         <p class="hero-actions">
-          <a class="button" href="#work">See the work</a>
+          <a class="button" href="#projects">See the projects</a>
           <a class="button ghost is-placeholder" href="resume.html">Resume · To fill in</a>
           <a class="button ghost is-placeholder" href="#contact">LinkedIn · To fill in</a>
           <a class="button ghost" href="mailto:dahliaqxh@gmail.com">Email</a>
@@ -77,51 +77,61 @@
       </div>
     </section>
 
-    <section id="work" aria-labelledby="work-heading">
+    <span id="work" class="anchor-alias" aria-hidden="true"></span>
+    <section id="projects" aria-labelledby="projects-heading">
       <div class="section-head">
-        <h2 id="work-heading">Work</h2>
-        <p class="section-note">To fill in. Replace these cards with real projects. Each card can link to its own project page.</p>
+        <h2 id="projects-heading">Projects</h2>
       </div>
 
       <article class="build">
-        <div class="shot-placeholder">To fill in / Project screenshot</div>
+        <figure class="shot">
+          <img src="img/nephrosense-ui.png" width="850" height="1320" alt="NephroSense product interface mock, showing the patient app and doctor risk dashboard.">
+        </figure>
         <div>
           <div class="build-head">
-            <h3>To fill in / Project 1</h3>
-            <span class="badge">Placeholder</span>
+            <h3>NephroSense</h3>
+            <span class="badge">STARTUP · REVENUE-GENERATING</span>
           </div>
-          <p class="problem"><span class="placeholder">To fill in / One-line problem or outcome</span></p>
-          <ul class="features">
-            <li><span class="placeholder">To fill in / What you built</span></li>
-            <li><span class="placeholder">To fill in / Methods or tools</span></li>
-            <li><span class="placeholder">To fill in / Result</span></li>
-          </ul>
-          <p class="tags"><span>To fill in / Tag</span><span>To fill in / Tag</span></p>
+          <p class="problem">AI follow-up that flags kidney transplant complications before the next clinic visit.</p>
+          <p class="tags"><span>medical LLM</span><span>digital twin</span><span>risk stratification</span><span>health-tech</span><span>go-to-market</span><span>lean canvas</span></p>
           <p class="build-actions">
-            <a class="button" href="work/project-1.html">Open project page</a>
-            <span class="button ghost is-placeholder">GitHub · To fill in</span>
+            <a class="button" href="projects/nephrosense.html">Open project page</a>
+            <span class="button ghost is-placeholder">Pitch deck · link to fill in</span>
+            <span class="button ghost is-placeholder">Entro Bio · link to fill in</span>
           </p>
         </div>
       </article>
 
-      <article class="build">
-        <div class="shot-placeholder">To fill in / Project screenshot</div>
+      <article class="build no-shot">
         <div>
           <div class="build-head">
-            <h3>To fill in / Project 2</h3>
-            <span class="badge">Placeholder</span>
+            <h3>Agentic AI for Vulnerability Exposure Assessment</h3>
+            <span class="badge">CLIENT PROJECT · DTCC</span>
           </div>
-          <p class="problem"><span class="placeholder">To fill in / One-line problem or outcome</span></p>
-          <ul class="features">
-            <li><span class="placeholder">To fill in / What you built</span></li>
-            <li><span class="placeholder">To fill in / Methods or tools</span></li>
-            <li><span class="placeholder">To fill in / Result</span></li>
-          </ul>
-          <p class="tags"><span>To fill in / Tag</span><span>To fill in / Tag</span></p>
+          <p class="problem">Analysts were re-triaging every CVE by hand. This lets AI do the reassessment while analysts keep the final say.</p>
+          <p class="tags"><span>Python</span><span>Jupyter</span><span>SSVC</span><span>NVD API</span><span>CISA KEV</span><span>EPSS</span><span>human-in-the-loop</span></p>
           <p class="build-actions">
-            <a class="button" href="work/project-2.html">Open project page</a>
-            <span class="button ghost is-placeholder">GitHub · To fill in</span>
+            <a class="button" href="projects/agentic-ai-vulnerability-exposure-assessment.html">Open project page</a>
+            <span class="button ghost is-placeholder">Watch the 3-min demo · video not on the site yet</span>
+            <span class="button ghost is-placeholder">Read the case study · link to fill in</span>
           </p>
+          <p class="link-note">The 3-minute demo video is not on the site yet.</p>
+        </div>
+      </article>
+
+      <article class="build no-shot">
+        <div>
+          <div class="build-head">
+            <h3>FraudGuard</h3>
+            <span class="badge">COURSE PROJECT · FINTECH 512</span>
+          </div>
+          <p class="problem">Fraud detection that explains every flag, so analysts aren’t stuck trusting a black box.</p>
+          <p class="tags"><span>Python</span><span>Flask</span><span>scikit-learn</span><span>Isolation Forest</span><span>SQLite</span><span>pytest</span><span>GitLab</span></p>
+          <p class="build-actions">
+            <a class="button" href="projects/fraudguard.html">Open project page</a>
+            <span class="button ghost is-placeholder">Watch the demo · link to fill in</span>
+          </p>
+          <p class="link-note">The GitLab repository is no longer available because the link expired.</p>
         </div>
       </article>
     </section>

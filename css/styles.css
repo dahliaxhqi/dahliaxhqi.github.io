@@ -434,6 +434,59 @@ h2::before {
   font-weight: 650;
 }
 
+.shot {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+  .build .shot img {
+    height: 22rem;
+  }
+
+.build .shot img {
+  width: 100%;
+  height: 28rem;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.build.no-shot {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.project-shot {
+  margin: 0;
+}
+
+.project-shot img {
+  display: block;
+  width: min(100%, 32rem);
+  height: auto;
+  margin: 0 auto;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+}
+
+.link-note {
+  margin: 0.85rem 0 0;
+  color: var(--muted);
+}
+
+.anchor-alias {
+  display: block;
+  height: 0;
+  scroll-margin-top: 1.5rem;
+}
+
 .paper-venue,
 .role-title,
 .school {
@@ -734,6 +787,10 @@ h3 {
   .section-head,
   .pair {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .build .shot img {
+    height: 22rem;
   }
 
   .pub-list .paper {
