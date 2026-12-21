@@ -459,6 +459,12 @@ h2::before {
   object-position: top center;
 }
 
+.build .shot.shot-fit img {
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+}
+
 .build.no-shot {
   grid-template-columns: minmax(0, 1fr);
 }
@@ -474,6 +480,10 @@ h2::before {
   margin: 0 auto;
   border: 1px solid var(--rule);
   border-radius: 12px;
+}
+
+.project-shot.project-shot-fit img {
+  width: 100%;
 }
 
 .link-note {
@@ -791,6 +801,10 @@ h3 {
 
   .build .shot img {
     height: 22rem;
+  }
+
+  .build .shot.shot-fit img {
+    height: auto;
   }
 
   .pub-list .paper {
