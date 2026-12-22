@@ -745,6 +745,24 @@ h3 {
   margin: 0.35rem 0 1rem;
 }
 
+.edu-entry + .edu-entry {
+  margin-top: 1.35rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid var(--rule);
+}
+
+.edu-entry .school {
+  margin: 0.35rem 0 0.2rem;
+}
+
+.edu-entry .when {
+  margin: 0;
+}
+
+.edu-entry + .honors {
+  margin-top: 1.35rem;
+}
+
 .honors {
   margin: 0;
   padding-left: 1.1rem;
