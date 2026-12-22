@@ -499,10 +499,17 @@ h2::before {
 .demo-video video {
   display: block;
   width: 100%;
+  max-width: 100%;
   height: auto;
   border: 1px solid var(--rule);
   border-radius: 12px;
   background: var(--surface);
+}
+
+.demo-video video {
+  aspect-ratio: 1440 / 900;
+  object-fit: contain;
+  background: #0b1220;
 }
 
 .shot-gallery figcaption,
