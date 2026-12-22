@@ -486,6 +486,36 @@ h2::before {
   width: 100%;
 }
 
+.shot-gallery {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.shot-gallery figure {
+  margin: 0;
+}
+
+.shot-gallery img,
+.demo-video video {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.shot-gallery figcaption,
+.demo-video figcaption {
+  margin: 0.55rem 0 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.demo-video {
+  margin: 0;
+}
+
 .link-note {
   margin: 0.85rem 0 0;
   color: var(--muted);
